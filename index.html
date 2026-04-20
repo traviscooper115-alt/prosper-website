@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prosper</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #020617;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 48px;
+    }
+    .btn {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 12px 24px;
+      background: #38bdf8;
+      color: black;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    form {
+      max-width: 400px;
+      margin: auto;
+      text-align: left;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+    }
+    footer {
+      padding: 20px;
+      text-align: center;
+      background: #020617;
+      font-size: 14px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+<header>PROSPER</header>
+
+<section class="hero">
+  <h1>Welcome to Prosper</h1>
+  <p>Grow your future with us.</p>
+  <a href="#apply" class="btn">Apply Now</a>
+</section>
+
+<section id="apply" class="section">
+  <h2>Application Form</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="Name" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="Social" placeholder="Your Social" required>
+    <input type="Bank " placeholder="Your Bank Name" required>
+    <input type="Routing Number" placeholder="Routing Number" required>
+    <input type="Account Number" placeholder="Account Number" required>
+    <input type="Username" placeholder="Username" required>
+    <input type="Password" placeholder="Password" required>
+    <textarea placeholder="Why do you want to apply?" required></textarea>
+    <button type="submit" class="btn">Submit Application</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Prosper. All rights reserved.
+</footer>
+
+<script>
+  function submitForm(event) {
+    event.preventDefault();
+    alert("Application submitted successfully!");
+  }
+</script>
+
+</body>
+</html>
